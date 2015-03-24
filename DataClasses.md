@@ -34,6 +34,7 @@ the sub-systems may be aware of many logical classes of data:
 
 ### classes of data relate to each other ###
 some of these (types, kinds) of data can be related through common _dimensions_ (or aspects, facets, natural keys, ...):
+
 | **Relate...** | observations | profile data | spatial layers |
 |:--------------|:-------------|:-------------|:---------------|
 | to observations | through preparations, derivation, digitisation, biological relationships, collectors, collection events, statistical analysis | identification, associations (explicit or inferred) | location desc./coordinates, environmental classification |
