@@ -6,19 +6,19 @@ This area of the wiki attempts to give the reader a central point for dm efforts
 
 ### Institution-specific pages ###
 
-|                                           | _Mobilisation_ _(if applicable)_   | _Final report pdf_    | _Technology_ _(if applicable)_           |
-|:------------------------------------------|:-----------------------------------|:----------------------|:-----------------------------------------|
-| Australian Museum                         | [FcigDM_AM]                        | [http://goo.gl/tEioQ] | _linux, ke-emu, texpress, bash, awk_     |
-| Australian National Fish Collection       | [FcigDM_ANFC]                      |                       | _linux, texpress, bash, perl_            |
-| Australian National Insect Collection     |                                    | [http://goo.gl/iOAEh] | _windows, biolink, sql server_           |
-| Australian National Wildlife Collection   | [FcigDM_ANWC]                      | [http://goo.gl/iT25T] | _windows, sql server, powershell, t-sql_ |
-| Museum Victoria                           |                                    | [http://goo.gl/RdJ54] | _linux, ke-emu_                          |
-| Northern Territory Museum and Art Gallery |                                    |                       |                                          |
-| Queen Victoria Museum Art Gallery         |                                    | [http://goo.gl/DF4YO] |                                          |
-| Queensland Museum                         | [FcigDM_QM]                        | [http://goo.gl/YW444] | _linux, vernon, mysql, bash, sql_        |
-| South Australian Museum Australia         | [FcigDM_SAM]                       | [http://goo.gl/cKOlj] | _linux, ke-emu, texpress, bash, awk_     |
-| Tasmanian Museum and Art Gallery          |                                    |                       |                                          |
-| Western Australia Museum                  | [FcigDM_WAM] _(only completeness)_ |                       | _windows, sql server, mysql?, pentaho_   |
+|                                           | *Mobilisation* *(if applicable)* | *Final report pdf*  | *Technology* *(if applicable)*           |
+|:------------------------------------------|:---------------------------------|:--------------------|:-----------------------------------------|
+| Australian Museum                         | FcigDM_AM                        | http://goo.gl/tEioQ | *linux, ke-emu, texpress, bash, awk*     |
+| Australian National Fish Collection       | FcigDM_ANFC                      |                     | *linux, texpress, bash, perl*            |
+| Australian National Insect Collection     |                                  | http://goo.gl/iOAEh | *windows, biolink, sql server*           |
+| Australian National Wildlife Collection   | FcigDM_ANWC                      | http://goo.gl/iT25T | *windows, sql server, powershell, t-sql* |
+| Museum Victoria                           |                                  | http://goo.gl/RdJ54 | *linux, ke-emu*                          |
+| Northern Territory Museum and Art Gallery |                                  |                     |                                          |
+| Queen Victoria Museum Art Gallery         |                                  | http://goo.gl/DF4YO |                                          |
+| Queensland Museum                         | FcigDM_QM                        | http://goo.gl/YW444 | *linux, vernon, mysql, bash, sql*        |
+| South Australian Museum Australia         | FcigDM_SAM                       | http://goo.gl/cKOlj | *linux, ke-emu, texpress, bash, awk*     |
+| Tasmanian Museum and Art Gallery          |                                  |                     |                                          |
+| Western Australia Museum                  | FcigDM_WAM *(only completeness)* |                     | *windows, sql server, mysql?, pentaho*   |
 
 <h3>All source-code in this wiki</h3>
 
