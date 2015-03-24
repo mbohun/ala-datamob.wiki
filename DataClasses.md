@@ -24,13 +24,13 @@ the sub-systems may be aware of many logical classes of data:
   1. resource descriptions (who, what)
   1. spatial (environmental) data (where)
 
-| | observations | profile data | resources | spatial |
-|:|:-------------|:-------------|:----------|:--------|
-| biocache | 1 |  |  | 2 |
-| spatial portal | 3 |  |  | 4 |
-| morphbank | 5 | 6 |  |  |
-| bie |  | 7 |  | 8 |
-| collectory |  |  | 9 |  |
+|                | observations | profile data | resources | spatial |
+|:---------------|:-------------|:-------------|:----------|:--------|
+| biocache       | 1            |              |           | 2       |
+| spatial portal | 3            |              |           | 4       |
+| morphbank      | 5            | 6            |           |         |
+| bie            |              | 7            |           | 8       |
+| collectory     |              |              | 9         |         |
 
 ### classes of data relate to each other ###
 some of these (types, kinds) of data can be related through common _dimensions_ (or aspects, facets, natural keys, ...):
