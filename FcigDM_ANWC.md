@@ -61,13 +61,13 @@ Data availability:<br>
 <tr>
 <td valign='top'><b>Source code</b></td>
 <td><a href='http://goo.gl/00wSg'>http://goo.gl/00wSg</a></td>
-<td><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc</a></td>
+<td><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc</a></td>
 </tr>
 
 <tr>
 <td valign='top'><b>Usage doco</b></td>
 <td><a href='http://goo.gl/jXIYd'>http://goo.gl/jXIYd</a></td>
-<td><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf</a></td>
+<td><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf</a></td>
 </tr>
 
 <tr>
@@ -85,21 +85,21 @@ Data availability:<br>
 
 ## Behavioural diagrams ##
 
-_From usage documentation http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf..._
+_From usage documentation https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc%20cms%20doco.20130103.pdf..._
 
 There are two parts to the exporter:
-  * the batch file ([anwc\_dwc.bat](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)),
-  * the sql query ([anwc\_dwc.sql](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.sql))
+  * the batch file ([anwc\_dwc.bat](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)),
+  * the sql query ([anwc\_dwc.sql](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql))
 
 ### anwc\_dwc.bat ###
 The first export component is a bash shell script, anwc\_dwc.bat, which is the entry point for running an export. This batch script encourages powershell.exe to connect to the sqlserver database and obtain the result of the query (see anwc\_dwc.sql) into darwincore-csv format; it then compresses the data using 7zip.exe and uploads the file to the upload.ala.org.au sftp server using psftp.exe.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.bat.png)](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)<br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.bat'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.bat</a></i>
+[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.bat.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)<br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat</a></i>
 
 <h3>anwc_dwc.sql</h3>
 The second export component is the sqlsvr query, anwc_dwc.sql, which is called by the batch file and powershell.exe. This must reside in the same directory as the batch file. It will extract data, joining source tables and introducing constants where necessary. Output is to anwc-dwcdata.csv in the same directory as the batch file.<br>
 <br>
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql.png' /></a><br>
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql-ddconv.png' /></a><br>
-<i>Activity diagrams for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anwc/anwc_dwc.sql</a></i>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql-ddconv.png' /></a><br>
+<i>Activity diagrams for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql</a></i>

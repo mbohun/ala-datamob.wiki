@@ -62,13 +62,13 @@ Data availability:<br>
 <tr>
 <td valign='top'><b>Source code</b></td>
 <td><a href='http://goo.gl/kI0d8'>http://goo.gl/kI0d8</a></td>
-<td><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am</a></td>
+<td><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am</a></td>
 </tr>
 
 <tr>
 <td valign='top'><b>Usage doco</b></td>
 <td><a href='http://goo.gl/Aw6Zy'>http://goo.gl/Aw6Zy</a></td>
-<td><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf</a></td>
+<td><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf</a></td>
 </tr>
 
 <tr>
@@ -86,13 +86,13 @@ Data availability:<br>
 
 ## Behavioural diagrams ##
 
-_From usage documentation http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf..._
+_From usage documentation https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/am%20cms%20doco.20130103.pdf..._
 
 There are five parts to the exporter:
-  * the main script ([dwcdm2.sh](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2.sh)),
+  * the main script ([dwcdm2.sh](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2.sh)),
   * the disciplines-list (disciplines-list),
-  * the sub-script ([dwcdm2dsx.sh](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2dsx.sh)),
-  * the data mapping scripts ([ozdc\_full.awk](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_full.awk), [ozdc\_id.awk](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_id.awk)), and
+  * the sub-script ([dwcdm2dsx.sh](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2dsx.sh)),
+  * the data mapping scripts ([ozdc\_full.awk](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_full.awk), [ozdc\_id.awk](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_id.awk)), and
   * the update script (amupdate.sh).
 
 ### dwcdm2.sh ###
@@ -108,8 +108,8 @@ rename this file, dwcdm2.sh will rebuild it from the database.
 Note: this is a costly operation (roughly 2 hours) and no subsequent exports will occur, to allow for any unwanted
 disciplines to be excluded by deletion or comment.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-dwcdm2.sh.png)](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2.sh)<br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2.sh'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2.sh</a></i>
+[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-dwcdm2.sh.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2.sh)<br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2.sh'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2.sh</a></i>
 
 <h3>dwcdm2dsx.sh</h3>
 The third export component is a bash shell script, /amexport/dwcdm2dsx.sh, which is called by dwcdm2.sh for<br>
@@ -118,13 +118,13 @@ depending. Scripts ozdc_full.awk and ozdc_id.awk are called by dwcdm2dsx.sh, and
 an emu export and a darwincore csv. The output file DISCIPLINE-dwcid.csv is converted by ozdc_id.awk while<br>
 DISCIPLINE-dwcdata.csv is converted by ozdc_full.awk.<br>
 <br>
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2dsx.sh'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-dwcdm2dsx.sh.png' /></a><br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2dsx.sh'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/dwcdm2dsx.sh</a></i>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2dsx.sh'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-dwcdm2dsx.sh.png' /></a><br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2dsx.sh'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/dwcdm2dsx.sh</a></i>
 
 <h3>ozdc_full.awk, ozdc_id.awk</h3>
 The fourth export component are the awk scripts, /amexport/ozdc_full.awk and /amexport/ozdc_id.awk. These<br>
 scripts handle the mapping between an emu export and a darwincore csv – they are called on by dwcdm2dsx.sh<br>
 to convert data inline before output csv files are written by dwcdm2.sh.<br>
 <br>
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_full.awk'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-ozdwc.awk.png' /></a><br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_full.awk'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_full.awk</a> and <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_id.awk'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/am/ozdc_id.awk</a></i>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_full.awk'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/am-ozdwc.awk.png' /></a><br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_full.awk'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_full.awk</a> and <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_id.awk'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/am/ozdc_id.awk</a></i>

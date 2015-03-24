@@ -62,7 +62,7 @@ Data availability:<br>
 <tr>
 <td valign='top'><b>Source code</b></td>
 <td><a href='http://goo.gl/yzV59'>http://goo.gl/yzV59</a></td>
-<td><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc</a></td>
+<td><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc</a></td>
 </tr>
 
 <a href='Hidden comment: 
@@ -77,7 +77,7 @@ Unknown end tag for </td>
 Unknown end tag for </td>
 
 
-<td>[http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf]
+<td>[https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf]
 
 Unknown end tag for </td>
 
@@ -132,9 +132,9 @@ Unknown end tag for </tr-->
 ## Behaviour ##
 
 There are three parts to the mapping:
-  * the main script ([anfc\_dwc.run.pl](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)),
-  * main mapping script ([anfc\_dwc.map.pl](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl)),
-  * country/state/ocean values mapping ([anfc\_dwc.map-cntryocn.pl](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map-cntryocn.pl)).
+  * the main script ([anfc\_dwc.run.pl](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)),
+  * main mapping script ([anfc\_dwc.map.pl](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl)),
+  * country/state/ocean values mapping ([anfc\_dwc.map-cntryocn.pl](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map-cntryocn.pl)).
 
 This document doesn't cover (_refer to the data manager_):
   * method used to extract data from the _texpress_ database
@@ -157,8 +157,8 @@ After establishing a valid environment it reads from the input stream and expect
 
 Each row is mapped individually, as it is encountered in the source file, via the `map_record()` function defined in _anfc\_dwc.map.pl_. Mapping results - stored in a temporary variable `@arr_output` - are printed to the output stream (if possible) and any warnings or errors encountered during the mapping are stored in the `%hErrors` buffer. Under successful conditions the script also prints periodically to the log stream, with any error rows being specifically marked as well. At the end of input processing, the contents of the error buffer are flushed to the error stream in a structured format.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.run.png)](http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)<br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl</a></i>
+[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.run.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)<br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl</a></i>
 
 <h3>anfc_dwc.map.pl</h3>
 This script defines the logic to transform ANFC source data to the target model; <code>map_dwc_header()</code> and <code>map_record()</code> are called by <i>anfc_dwc.run.pl</i>; the other functions - <code>map_coords()</code>, <code>dPrecisionDDM()</code>, <code>isNum()</code> and <code>sConvertDDM()</code> - are helpers.<br>
@@ -171,8 +171,8 @@ This function is called by <i>anfc_dwc.run.pl</i> to establish the output darwin
 <h4>map_record()</h4>
 This function is called by <i>anfc_dwc.run.pl</i> for each valid data row. All of the system-specific logic for converting ANFC source data to simple-dwc should live here, or in helper functions called by <code>map_record()</code>.<br>
 <br>
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.png' /></a><br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_record()</code> <i>function</i>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.png' /></a><br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_record()</code> <i>function</i>
 
 Details on the steps in the previous diagram correspond with activity in <i>anfc_dwc.map.pl</i>:<br>
 <ul><li>5.1 - map constants and 1:1 fields -<br>
@@ -215,8 +215,8 @@ Called from <code>map_record()</code> to handle populating -<br>
 </li><li><code>dwc.coordinatePrecision</code>
 </li><li><b>note:</b> <code>dwc.verbatimLatitude</code> and <code>dwc.verbatimLongitude</code> are populated with source data by <code>map_record()</code> regardless of result</li></ul>
 
-<a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.coords.png' /></a><br>
-<i>Activity diagram for <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_coords()</code> <i>function</i>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.coords.png' /></a><br>
+<i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_coords()</code> <i>function</i>
 
 <h3>anfc_dwc.map-cntryocn.pl</h3>
 The third export component is a perl script that validates potential<br>
@@ -231,8 +231,8 @@ Value mappings found in this script indicate a valid source-value, and if requre
 target value. If new candidate source values are required for these target fields then this script<br>
 should be updated to reflect the new values, however, if new logic is required to determine <i>how</i>
 values are populated, the reader is referred back to<br>
-<i><a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>anfc_dwc.map.pl</a></i>.<br>
+<i><a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>anfc_dwc.map.pl</a></i>.<br>
 <br>
 <br>
 <h3>Pentaho ktr usage documentation</h3>
-<i><b>Older pentaho transformation</b> used to prototype the mapping to simple-dwc <a href='http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf'>http://ala-datamob.googlecode.com/svn/trunk/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf</a>...</i>
+<i><b>Older pentaho transformation</b> used to prototype the mapping to simple-dwc <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc%20cms%20doco.20130103.pdf</a>...</i>
