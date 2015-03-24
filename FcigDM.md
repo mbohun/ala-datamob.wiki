@@ -8,7 +8,7 @@ This area of the wiki attempts to give the reader a central point for dm efforts
 
 |                                           | *Mobilisation* *(if applicable)* | *Final report pdf*  | *Technology* *(if applicable)*           |
 |:------------------------------------------|:---------------------------------|:--------------------|:-----------------------------------------|
-| Australian Museum                         | FcigDM_AM                        | http://goo.gl/tEioQ | *linux, ke-emu, texpress, bash, awk*     |
+| Australian Museum                         | [FcigDM_AM](FcigDM_AM)           | http://goo.gl/tEioQ | *linux, ke-emu, texpress, bash, awk*     |
 | Australian National Fish Collection       | FcigDM_ANFC                      |                     | *linux, texpress, bash, perl*            |
 | Australian National Insect Collection     |                                  | http://goo.gl/iOAEh | *windows, biolink, sql server*           |
 | Australian National Wildlife Collection   | FcigDM_ANWC                      | http://goo.gl/iT25T | *windows, sql server, powershell, t-sql* |
