@@ -21,7 +21,7 @@ This wiki is relevant to a number of different groups sharing biodiversity infor
 <br>
 <h1>Domain-specific documents #
 
-## [Herbaria data mobilisation](HerbariaDM.md) ##
+## [Herbaria data mobilisation](HerbariaDM) ##
 
 
-## [Faunal collections' data mobilisation](FcigDM.md) ##
+## [Faunal collections' data mobilisation](FcigDM) ##

@@ -7,7 +7,7 @@ Note: truncating is (potentially) a more robust method for denaturing/blurring l
 see below for a simple truncating algorithm
 
 ### For conversion between degrees minutes seconds & decimal degrees, see: ###
-http://code.google.com/p/ala-datamob/wiki/DataClassesSpatial?ts=1396308460&updated=DataClassesSpatial#Regarding_co-ordinates_in_degrees_%C2%B0_(arc)minutes_%27_(arc)se
+DataClassesSpatial?ts=1396308460&updated=DataClassesSpatial#Regarding_co-ordinates_in_degrees_%C2%B0_(arc)minutes_%27_(arc)se
 
 ### For a primer on the whole topic of geospatial data, see: ###
 http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf

@@ -16,7 +16,7 @@ In the case of coordinate locations, **accuracy (uncertainty) should not be infe
 
 
 ### Occurrence data attribute – precision of coordinate locations ###
-Coordinate data stored in the Atlas has often passed through [a conversion process en route to the database](DataClassesCoordinateConversion.md). The conversion process to decimal degrees may well result in 5 or more digits after the decimal point, representing ~1 metre or less at the equator.
+Coordinate data stored in the Atlas has often passed through [a conversion process en route to the database](DataClassesCoordinateConversion). The conversion process to decimal degrees may well result in 5 or more digits after the decimal point, representing ~1 metre or less at the equator.
 
 This implied precision is not warranted if we look at some common methods of determining location. When using GPS an error of +/- 10m must be allowed for, or, a location may have been recorded as a 6-figure grid reference; assuming skilled map-reading, this puts the location within a 100m x 100m square. These are the true numerical precision (or resolution) of the measurements, and should be kept in mind.
 
@@ -42,6 +42,6 @@ https://docs.google.com/file/d/0B7rqu1P0r1N0MmU0ZjE2YzUtNTYwZS00ZTI4LTllMmUtNzFm
 
 For a primer on coordinate locations, see: http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf
 
-One discussion around how to handle uncertainty when it isn't provided as metadata, see: http://code.google.com/p/ala-dataquality/wiki/UNCERTAINTY_NOT_SPECIFIED
+One discussion around how to handle uncertainty when it isn't provided as metadata, see: https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/UNCERTAINTY_NOT_SPECIFIED
 
 **TODO**: _link to A. Tindall's doco on georeferencing..._

@@ -1,7 +1,7 @@
 # Introduction #
 2013/14 - _i rescued this from the old sites portal, which is behind a closed door - maybe one day i'll revise it to read a little easier_
 
-This page sits within the broader context of [spatial data](DataClassesSpatial.md), and applies to converting or obfuscating (denaturing / blurring) coordinate locations.
+This page sits within the broader context of [spatial data](DataClassesSpatial), and applies to converting or obfuscating (denaturing / blurring) coordinate locations.
 
 ### For a primer on some important fundamentals of coordinate location data, see: ###
 http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf
@@ -10,7 +10,7 @@ http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationd
 
 # Conversion #
 Depending on how data are presented, some (mathematical) conversion may be called for:
-  1. [Darwincore](DataStandardsDwC.md) would like decimal degrees.
+  1. [Darwincore](DataStandardsDwC) would like decimal degrees.
   1. ...
   1. ...
   1. ...
@@ -26,7 +26,7 @@ there is a mathematical relationship between the two the algorithm is as follows
 some considerations when performing this conversion:
   1. be wary of floating point arithmetic and ambiguities: calculate once and store the value in a string to avoid inconsistent references to the same value; more info: http://www.validlab.com/goldberg/paper.pdf
   1. if your smallest unit is minutes, truncate DD to three decimal places (hundreds of metres) to avoiding giving a false sense of precision; if seconds, truncate DD to five decimal places (metres)
-  1. [DataClassesCoordinateQuality](DataClassesCoordinateQuality.md) for more info. on accuracy & precision
+  1. [DataClassesCoordinateQuality](DataClassesCoordinateQuality) for more info. on accuracy & precision
 
 ## For conversion between geoco ##
 There are a further two kinds of conversions to make on coordinate data:

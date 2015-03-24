@@ -1,7 +1,7 @@
 # Australian Museum: primary collection management system darwincore export #
 
 ## Introduction ##
-This is an implementation of a darwincore export, for one of the [FCIG-OZCAM participants](FcigDM.md).
+This is an implementation of a darwincore export, for one of the [FCIG-OZCAM participants](FcigDM).
 
 ## Artefacts and synopsis ##
 
@@ -16,7 +16,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 <tr>
 <td><b>This wiki page</b></td>
 <td><a href='http://goo.gl/w1Z9m'>http://goo.gl/w1Z9m</a></td>
-<td><a href='http://code.google.com/p/ala-datamob/wiki/FcigDM_AM'>http://code.google.com/p/ala-datamob/wiki/FcigDM_AM</a></td>
+<td><a href='FcigDM_AM'>FcigDM_AM</a></td>
 </tr>
 
 <tr>
@@ -29,7 +29,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 <tr><td> Adhoc query </td><td> texql </td></tr>
 <tr><td> Bulk export method </td><td> texkfdump, texexport </td></tr>
 <tr><td> Schema reporting </td><td> texdescribe </td></tr>
-<tr><td> <a href='DataStandardsDwC.md'>DwC</a> mapping </td><td> awk script </td></tr>
+<tr><td> <a href='DataStandardsDwC'>DwC</a> mapping </td><td> awk script </td></tr>
 <tr><td> Compression, transmission </td><td> gzip, sftp to upload.ala.org.au </td></tr></tbody></table>
 
 </td>
@@ -38,7 +38,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 
 <tr>
 <td valign='top'><b>Output data</b></td>
-<td><a href='DataStandardsDwC.md'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
+<td><a href='DataStandardsDwC'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
 <br>
 <table><thead><th> institutionCode </th><th> "AM" </th></thead><tbody>
 <tr><td> dcterms:type </td><td> "PhysicalObject" </td></tr>
@@ -54,7 +54,7 @@ Data availability:<br>
 
 
 <tr>
-<td valign='top'><b><a href='http://code.google.com/p/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
+<td valign='top'><b><a href='https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
 <td><a href='http://goo.gl/dB4W6'>http://goo.gl/dB4W6</a></td>
 <td><a href='https://docs.google.com/folder/d/0ByNWJFdh4pHZZTExOTU5ZTMtNjE4Yy00ODk0LWIxNzktOGRhZTczZDgxMmUz/edit'>Google docs -&gt; Data management -&gt; CompletenessDwC -&gt; am-emu.dwccm.26</a></td>
 </tr>

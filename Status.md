@@ -7,4 +7,4 @@ _from google docs [DM Status](https://docs.google.com/spreadsheet/ccc?key=0AiNWJ
 for a schedule of guilty parties, please contact us using the details [on the main page](http://code.google.com/p/ala-datamob/#Contact_us...)...
 
 ## Implementations ##
-Analyses and code are found at [FcigDM](FcigDM.md), while analyses only at [HerbariaDM](HerbariaDM.md).
+Analyses and code are found at [FcigDM](FcigDM), while analyses only at [HerbariaDM](HerbariaDM).

@@ -18,7 +18,7 @@ DwC mapping will consist of a first-pass (minimal) mapping of source data to the
 For a dwc mapping to occur, a proof-of-concept exporter must be completed, or in lieu of this, a data sample is provided by the data custodian with a sufficient number of records to be representative of the data collection as a whole.
 
 The dwc mapping will be documented in a completeness model spreadsheet, in the Mapping section.
-(Please see: http://code.google.com/p/ala-dataquality/wiki/CompletenessModel)
+(Please see: https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel)
 
 ## 3. ALA for loading ##
 This proves the most appropriate method of transferring data to the Atlas systems, based on what is possible given the constraints imposed by the source system and infrastructure.
@@ -63,7 +63,7 @@ Physically, the functions provided by any of these components may well be incorp
 
 ## The necessary components of an exporter ##
   1. an _export storage mechanism_ to hold your data for your own (private) purposes, _e.g._ data analysis & planning, and a _push mechanism_ to bundle and send the data (_e.g._ sftp);
-  1. the _export storage mechanism_ revised to hold data in a [standard form](DataStandards.md) (_i.e._ for public consumption) with a working _push mechanism_, _i.e._ proof of ability to move data externally;
+  1. the _export storage mechanism_ revised to hold data in a [standard form](DataStandards) (_i.e._ for public consumption) with a working _push mechanism_, _i.e._ proof of ability to move data externally;
   1. _if desired_, a mechanism that supports on-demand harvesting by interested parties, _e.g._ a biocase data provider, or a website download;
 
 see _More details on implementing_ for more detail on these necessary components...
@@ -79,7 +79,7 @@ _Please note: information on process in the following section somewhat contradic
 
 ## Outputs (artefacts) ##
 The following output exists after the first pass (iteration):
-  1. sample of (or a complete) export of existing data, not necessarily in one of the [standard forms](DataStandards.md);
+  1. sample of (or a complete) export of existing data, not necessarily in one of the [standard forms](DataStandards);
   1. completeness analysis first pass:
     * completeness iteration(s) with data provider
     * future enhancements in completeness

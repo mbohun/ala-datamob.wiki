@@ -1,7 +1,7 @@
 # Australian National Fish Collection: primary collection management system darwincore export #
 
 ## Introduction ##
-This is an implementation of a darwincore export, for one of the [FCIG-OZCAM participants](FcigDM.md).
+This is an implementation of a darwincore export, for one of the [FCIG-OZCAM participants](FcigDM).
 
 ## Artefacts and synopsis ##
 
@@ -16,7 +16,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 <tr>
 <td><b>This wiki page</b></td>
 <td><a href='http://goo.gl/XfgHU'>http://goo.gl/XfgHU</a></td>
-<td><a href='http://code.google.com/p/ala-datamob/wiki/FcigDM_ANFC'>http://code.google.com/p/ala-datamob/wiki/FcigDM_ANFC</a></td>
+<td><a href='FcigDM_ANFC'>FcigDM_ANFC</a></td>
 </tr>
 
 <tr>
@@ -29,7 +29,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 <tr><td> Adhoc query </td><td>  </td></tr>
 <tr><td> Bulk export method </td><td>  </td></tr>
 <tr><td> Schema reporting </td><td>  </td></tr>
-<tr><td> <a href='DataStandardsDwC.md'>DwC</a> mapping </td><td> perl script </td></tr>
+<tr><td> <a href='DataStandardsDwC'>DwC</a> mapping </td><td> perl script </td></tr>
 <tr><td> Compression, transmission </td><td> gzip, sftp to upload.ala.org.au </td></tr></tbody></table>
 
 </td>
@@ -38,7 +38,7 @@ This is an implementation of a darwincore export, for one of the [FCIG-OZCAM par
 
 <tr>
 <td valign='top'><b>Output data</b></td>
-<td><a href='DataStandardsDwC.md'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
+<td><a href='DataStandardsDwC'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
 <br>
 <table><thead><th> institutionCode </th><th> "CSIRO" </th></thead><tbody>
 <tr><td> dcterms:type </td><td> "PhysicalObject" </td></tr>
@@ -54,7 +54,7 @@ Data availability:<br>
 
 
 <tr>
-<td valign='top'><b><a href='http://code.google.com/p/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
+<td valign='top'><b><a href='https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
 <td><a href='http://goo.gl/Yv6k9'>http://goo.gl/Yv6k9</a></td>
 <td><a href='https://docs.google.com/folder/d/0ByNWJFdh4pHZZTExOTU5ZTMtNjE4Yy00ODk0LWIxNzktOGRhZTczZDgxMmUz/edit'>Google docs -&gt; Data management -&gt; CompletenessDwC -&gt; anfc.dwccm.26</a></td>
 </tr>
@@ -142,7 +142,7 @@ This document doesn't cover (_refer to the data manager_):
 
 ### anfc\_dwc.run.pl ###
 The first export component is a perl script, anfc\_dwc.run.pl, which is the entry point for mapping a previously generated
-report to the [simple-dwc](DataStandardsDwC.md) format – this script takes instruction through the command line for various
+report to the [simple-dwc](DataStandardsDwC) format – this script takes instruction through the command line for various
 input/output options:
 ```
 usage: anfc_dwc.run.pl <IN> <OUT> <ERROR> <LOG>

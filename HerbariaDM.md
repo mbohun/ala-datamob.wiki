@@ -5,7 +5,7 @@
       * 1. let RBG Victoria continue to manage the aggregation of BioCASe data providers
       * 2. RBGVic to push an export to the ALA daily in simple-hispid5 format, containing changed records (delta), plus a full listing of record identifiers only (to communicate any deletions)
     * In addition to this, some work to improve the quality of data within the group and the wider community:
-      * 3. generate a completeness model for hispid5 – a planning tool that allows any organisation using the hispid5 standard to analyse quality completeness; http://code.google.com/p/ala-dataquality/wiki/CompletenessModel
+      * 3. generate a completeness model for hispid5 – a planning tool that allows any organisation using the hispid5 standard to analyse quality completeness; https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel
       * 4. use the completeness model to review the existing HISPID-5 BioCASe mappings of the CHAH partners;
     * Finally, some work to help organisations within the community to share data:
       * 5. make available a second, less complex data transfer option for data providers with lesser capability or more restricted infrastructure ('simple-hispid5' csv);
@@ -22,5 +22,5 @@
       * HISCOM to review HISPID5, particularly the HISPID vocabularies.
       * HISCOM to require data custodians to assign permanent identifiers to the provided records, following TDWG recommendations (http://www.tdwg.org/standards/150).
 
-  * [Discussions about these proposals](HerbariaDMNotes.md)
+  * [Discussions about these proposals](HerbariaDMNotes)
     * salient points from any discussions arising out of these proposals

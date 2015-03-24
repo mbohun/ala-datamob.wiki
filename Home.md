@@ -10,7 +10,7 @@ In short, _data mobilisation_ (DM) is used to refer to the standardised, automat
 ### Exporting from the data provider ###
 Where an institution curates their data in systems as part of their own processes, they may then wish to share their data with the public through the ALA, or take advantage of some of the Atlas' systems to perform data analysis.
 
-This organisation then hosts system code that automates (or makes repeatable) the translation of these data into a standard form (_e.g. [DarwinCore](DataStandardsDwC.md) or [HISPID](DataStandardsHISPID.md)_); this process pushes data to the Atlas periodically, or somehow makes them available for harvest on demand by any interested party. **Data mobilisation** is the term we use to describe this concept.
+This organisation then hosts system code that automates (or makes repeatable) the translation of these data into a standard form (_e.g. [DarwinCore](DataStandardsDwC) or [HISPID](DataStandardsHISPID)_); this process pushes data to the Atlas periodically, or somehow makes them available for harvest on demand by any interested party. **Data mobilisation** is the term we use to describe this concept.
 
 ### Importing to the data provider ###
 _Data repatriation_ can be considered the return and integration of any post-analysis or value-added data into a data provider's system boundary, to potentially improve data within their source systems. At least two distinct activities are represented by this concept and in both cases, it might be desirable for the source system to store or make available these efforts by their 'downstream' data consumers:
@@ -20,25 +20,25 @@ _Data repatriation_ can be considered the return and integration of any post-ana
 
 ## Conceptual menu... ##
 <table><tr><td>
-<table><thead><th> Specific implementations of DM (coupled to their source systems) for <b><a href='FcigDM.md'>faunal collections</a></b> and <b><a href='HerbariaDM.md'>herbaria</a></b> </th></thead><tbody>
-<tr><td> <b><a href='Status.md'>Status</a></b> of the partner institutions </td></tr>
-<tr><td> Domain-specific data standards: <b><a href='DataStandardsDwC.md'>Darwincore</a></b> for faunal collections and <b><a href='DataStandardsHISPID.md'>HISPID</a></b> for herbaria </td></tr>
-<tr><td> <b><a href='BioDomains.md'>Domains in biodiversity</a></b> - arbitrary boxing of groups (either core data-gathering or supplementary <i>aka derived,secondary,satellite,...</i> data-generating) </td></tr>
+<table><thead><th> Specific implementations of DM (coupled to their source systems) for <b><a href='FcigDM'>faunal collections</a></b> and <b><a href='HerbariaDM'>herbaria</a></b> </th></thead><tbody>
+<tr><td> <b><a href='Status'>Status</a></b> of the partner institutions </td></tr>
+<tr><td> Domain-specific data standards: <b><a href='DataStandardsDwC'>Darwincore</a></b> for faunal collections and <b><a href='DataStandardsHISPID'>HISPID</a></b> for herbaria </td></tr>
+<tr><td> <b><a href='BioDomains'>Domains in biodiversity</a></b> - arbitrary boxing of groups (either core data-gathering or supplementary <i>aka derived,secondary,satellite,...</i> data-generating) </td></tr>
 </td></tr></table></tbody></table>
 
 <table><tr><td>
-<table><thead><th> Relevant Atlas sub-systems, particularly the <b><a href='AtlasSubsysBiocache.md'>Biocache</a></b>, <b><a href='AtlasSubsysIngest.md'>Ingest</a></b> and <b><a href='AtlasSubsysQuality.md'>Quality</a></b> subsystems </th></thead><tbody>
+<table><thead><th> Relevant Atlas sub-systems, particularly the <b><a href='AtlasSubsysBiocache'>Biocache</a></b>, <b><a href='AtlasSubsysIngest'>Ingest</a></b> and <b><a href='AtlasSubsysQuality'>Quality</a></b> subsystems </th></thead><tbody>
 </td></tr></table></tbody></table>
 
 <table><tr><td>
-<table><thead><th> <b><a href='DataClasses.md'>Classes of data</a></b> and how they surface in the Atlas] </th></thead><tbody>
-<tr><td> <b><a href='RelatedRecords.md'>Identifying and communicating relationships</a></b> (derived collection items, inferred records, duplicates ...) </td></tr>
-<tr><td> <b><a href='DataClassesSpatial.md'>Spatial data</a></b> and some of its considerations </td></tr>
+<table><thead><th> <b><a href='DataClasses'>Classes of data</a></b> and how they surface in the Atlas] </th></thead><tbody>
+<tr><td> <b><a href='RelatedRecords'>Identifying and communicating relationships</a></b> (derived collection items, inferred records, duplicates ...) </td></tr>
+<tr><td> <b><a href='DataClassesSpatial'>Spatial data</a></b> and some of its considerations </td></tr>
 </td></tr></table></tbody></table>
 
 <table><tr><td>
-<table><thead><th> A logical, more <b><a href='LogicalProcess.md'>abstract DM process</a></b> </th></thead><tbody>
-<tr><td> <b><a href='http://code.google.com/p/ala-dataquality/wiki/CompletenessModel'>DM completeness</a></b> - external link (fitness for use, quality at source) </td></tr>
+<table><thead><th> A logical, more <b><a href='LogicalProcess'>abstract DM process</a></b> </th></thead><tbody>
+<tr><td> <b><a href='https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel'>DM completeness</a></b> - external link (fitness for use, quality at source) </td></tr>
 <tr><td> Algorithms, analyses, processes for DM </td></tr>
 </td></tr></table></tbody></table>
 

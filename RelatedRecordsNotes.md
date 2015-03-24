@@ -1,4 +1,4 @@
-The main article, [RelatedRecords](RelatedRecords.md), was getting cluttered.
+The main article, [RelatedRecords](RelatedRecords), was getting cluttered.
 
 
 ---

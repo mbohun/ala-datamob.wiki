@@ -5,13 +5,13 @@
 http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf
 
 ## Regarding quality of coordinate locations ##
-[DataClassesCoordinateQuality](DataClassesCoordinateQuality.md)
+[DataClassesCoordinateQuality](DataClassesCoordinateQuality)
 
 ## Regarding coordinate conversions ##
-[DataClassesCoordinateConversion#Conversion](DataClassesCoordinateConversion#Conversion.md)
+[DataClassesCoordinateConversion#Conversion](DataClassesCoordinateConversion#Conversion)
 
 ## Regarding spatial generalisation (location blurring / obfuscation) ##
-[DataClassesCoordinateConversion#Obfuscation](DataClassesCoordinateConversion#Obfuscation.md)
+[DataClassesCoordinateConversion#Obfuscation](DataClassesCoordinateConversion#Obfuscation)
 
 
 # "Spatial Data" distinction #
@@ -19,7 +19,7 @@ In the context of the Atlas there appear to be many forms of spatial data. Gener
 
 | **Context**               | **Fact type**                                      | **Notes** |
 |:--------------------------|:---------------------------------------------------|:----------|
-| Occurrence              | point-location                                   | specimen/species observation <p>see <a href='DataStandardsDwC.md'>darwincore</a> terms  <i>dwc.<a href='http://rs.tdwg.org/dwc/terms/#decimalLatitude'>decimalLatitude</a></i>, <i>dwc.<a href='http://rs.tdwg.org/dwc/terms/#decimalLongitude'>decimalLongitude</a></i> and associated metadata; <p>also, review <a href='DataClassesCoordinateQuality.md'>DataClassesCoordinateQuality</a> <br>
+| Occurrence              | point-location                                   | specimen/species observation <p>see <a href='DataStandardsDwC'>darwincore</a> terms  <i>dwc.<a href='http://rs.tdwg.org/dwc/terms/#decimalLatitude'>decimalLatitude</a></i>, <i>dwc.<a href='http://rs.tdwg.org/dwc/terms/#decimalLongitude'>decimalLongitude</a></i> and associated metadata; <p>also, review <a href='DataClassesCoordinateQuality'>DataClassesCoordinateQuality</a> <br>
 <tr><td> Site                    </td><td> point & radius, line, simple or complex boundary </td><td> collecting event <p>can be defined as lines, eg: a trawl, or specified as closed boundaries such as a paddock or catchment boundary <p><i>dwc.<a href='http://rs.tdwg.org/dwc/terms/#footprintWKT'>footprintWKT</a></i> <p><i>shape</i> data define boundaries and are more complex than simple points, or point & radius </td></tr>
 <tr><td> Environmental (gridded) </td><td> sample at point <p>or more likely a <i>'smoothed'</i> or averaged value across a defined area </td><td> gridded data are usually (/can be) environmental properties within a particular space <p>properties might be 'rainfall for summer months' or 'primary soil classification' <p>the areas are usually normalised to allow easy comparison of variables between data sets (eg: grids of 1km<sup>2</sup> or 1 degree<sup>2</sup>), hence the name 'gridded' </td></tr>
 <tr><td> Contextual (polygonal)  </td><td> simple or complex boundary                       </td><td> a defined area, and usually some sort of associated classification/value, stored against a specific property <p>eg: property='state/territory', value='NSW'; or <p><a href='http://spatial.ala.org.au/layers/more/lith_geologicalunitpolygons1m'>property='soil classification', value='Pfry'</a>; </td></tr>

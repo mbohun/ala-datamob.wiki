@@ -1,5 +1,5 @@
 ## This document is a _problem statement_ only ##
-Please visit the [RelatedRecords](RelatedRecords.md) page where you will find proposals for handling these cases in DarwinCore & HISPID; i'll try to keep these scenarios up-to-date as more arise...
+Please visit the [RelatedRecords](RelatedRecords) page where you will find proposals for handling these cases in DarwinCore & HISPID; i'll try to keep these scenarios up-to-date as more arise...
 
 ## Scenarios ##
 
@@ -23,4 +23,4 @@ A standing assumption: these are patterns in the processes, hopefully evident in
   1. ...
 
 ## Further reading ##
-Please visit the [RelatedRecords](RelatedRecords.md) page where you will find proposals for handling these cases in DarwinCore & HISPID.
+Please visit the [RelatedRecords](RelatedRecords) page where you will find proposals for handling these cases in DarwinCore & HISPID.

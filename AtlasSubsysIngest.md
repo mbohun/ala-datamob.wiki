@@ -8,7 +8,7 @@ This is not an attempt to document the ingest sub-system - merely a pointer to t
 This wiki page is concerned only with the **`*`bold steps in the process** applied to occurrence records; preliminary steps are included for context:
   1. data provider and the atlas establish new system account, creating a new data resource for each discrete source-system, eg: a collection's specimen-record management system, or species profile database ... http://collections.ala.org.au/datasets
   1. the atlas generates a SFTP upload account on the upload server
-  1. **`*`data provider generates an export in [simple-dwc](DataStandardsDwC.md) csv format**
+  1. **`*`data provider generates an export in [simple-dwc](DataStandardsDwC) csv format**
   1. **`*`data provider uploads the compressed export**
   1. **`*`ingest subsystem periodically checks the sftp server for new files**
   1. **`*`a new file is found, downloaded, unpacked and a record loading process triggered**
@@ -22,7 +22,7 @@ Google docs➢Communications➢Data management➢<a href='http://goo.gl/bJfJr'>M
 Records are loaded into the biocache per each data resource<br>
 <ol><li>a search for an existing record,<br>
 </li><li>an attempt to match a taxon,<br>
-</li><li><a href='AtlasSubsysQuality.md'>a series of quality-tests</a>,<br>
+</li><li><a href='AtlasSubsysQuality'>a series of quality-tests</a>,<br>
 </li><li>a test for taxonomic sensitivity against state and commonwealth legislation, and<br>
 </li><li>a search for duplicate or associate records.</li></ol>
 

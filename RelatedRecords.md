@@ -16,7 +16,7 @@
 
 This document <a href='http://code.google.com/p/ala-datamob/RelatedRecords'>http://code.google.com/p/ala-datamob/RelatedRecords</a> is a draft proposal for handling relationships between data records. The intent of this proposal is to ensure the data standards and best-practice support communicating these relationships if the source data capture them.<br>
 <br>
-<b>At 07/12/2011 this document is still in draft form</b> first release for peer review; it supersedes (and subsumes) the earlier <a href='IdentifyingRelatedRecords.md'>IdentifyingRelatedRecords</a> document, also on this wiki.<br>
+<b>At 07/12/2011 this document is still in draft form</b> first release for peer review; it supersedes (and subsumes) the earlier <a href='IdentifyingRelatedRecords'>IdentifyingRelatedRecords</a> document, also on this wiki.<br>
 <br>
 <br>
 <h2>Relevance</h2>
@@ -122,7 +122,7 @@ The organisational boundary most likely plays a role in the distinction as well;
 Suffice it to say, types of data are likely handled in separate (sub-)systems with separate processes for managing them - this point forces us to reconsider some cases; _e.g._
   * a herbarium photographs a preserved specimen (core), the photo then being shared with full metadata to other institutions, those institutions treating this photo as a specimen in its own right (core);
 
-Consideration must also be given to the _[completeness](http://code.google.com/p/ala-dataquality/wiki/CompletenessModel)_ (http://code.google.com/p/ala-dataquality/wiki/CompletenessModel) of the data stored in sub-system(s) as an aggregate whole, or the ability to draw these data into a whole at the time of export; _e.g._
+Consideration must also be given to the _[completeness](https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel)_ (https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel) of the data stored in sub-system(s) as an aggregate whole, or the ability to draw these data into a whole at the time of export; _e.g._
   * a preserved specimen (core) which then has its skin dried and treated as a separate, but related, specimen in another database (core);
   * a dna sample is taken from a live specimen (core, core) which is then passed on with minimal metadata (supplement) _or full metadata (core)_ to another organisation for barcoding/sequencing;
 
@@ -489,7 +489,7 @@ This document is relevant to a number of different groups sharing biodiversity i
   * focussed on activities of the organisations within the group (i.e. areas of expertise),
   * any or all of the above!
 
-... see [BioDomains](BioDomains.md) on this wiki for more detailed information
+... see [BioDomains](BioDomains) on this wiki for more detailed information
 
 
 ## Appendix: Transport (file) formats in the specifications ##
@@ -511,7 +511,7 @@ full darwincore compliant xml file
 ### HISPID light ###
 standing proposal with hiscom to support a simpler file-format which is still hispid5-compliant (_note: this is not hispid 3/4_)
 
-http://code.google.com/p/ala-datamob/wiki/HerbariaDM
+HerbariaDM
 
 ### HISPID xml ###
 valid hispid5 xml

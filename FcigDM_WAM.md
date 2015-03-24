@@ -1,7 +1,7 @@
 # Western Australia Museum #
 
 ## Introduction ##
-This page is for one of the [FCIG-OZCAM participants](FcigDM.md).
+This page is for one of the [FCIG-OZCAM participants](FcigDM).
 
 ## Artefacts and synopsis ##
 
@@ -16,7 +16,7 @@ This page is for one of the [FCIG-OZCAM participants](FcigDM.md).
 <tr>
 <td><b>This wiki page</b></td>
 <td><a href='http://goo.gl/'>http://goo.gl/</a></td>
-<td><a href='http://code.google.com/p/ala-datamob/wiki/FcigDM_WAM'>http://code.google.com/p/ala-datamob/wiki/FcigDM_WAM</a></td>
+<td><a href='FcigDM_WAM'>FcigDM_WAM</a></td>
 </tr>
 
 <tr>
@@ -33,7 +33,7 @@ This page is for one of the [FCIG-OZCAM participants](FcigDM.md).
 
 <tr>
 <td valign='top'><b>Output data</b></td>
-<td><a href='DataStandardsDwC.md'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
+<td><a href='DataStandardsDwC'>Darwincore csv (simple-dwc) format</a> with non-standard FCIG extensions<br>
 <br>
 <table><thead><th> institutionCode </th><th> "WAM" </th></thead><tbody>
 <tr><td> dcterms:type </td><td> "PhysicalObject" </td></tr>
@@ -49,7 +49,7 @@ Data availability:<br>
 
 
 <tr>
-<td valign='top'><b><a href='http://code.google.com/p/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
+<td valign='top'><b><a href='https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/CompletenessModel'>Completeness model</a></b></td>
 <td valign='top'><a href='http://goo.gl/Y96tz'>http://goo.gl/Y96tz</a></td>
 <td>
 <table><thead><th> arachnida </th><th> <a href='http://goo.gl/hlxJ9'>http://goo.gl/hlxJ9</a> </th><th> <a href='https://docs.google.com/spreadsheet/ccc?key=0AiNWJFdh4pHZdDFDRW1Xc1RwUmFNcXo2a1RxbnRtLXc&hl=en_GB#gid=0'>https://docs.google.com/spreadsheet/ccc?key=0AiNWJFdh4pHZdDFDRW1Xc1RwUmFNcXo2a1RxbnRtLXc&amp;hl=en_GB#gid=0</a> </th></thead><tbody>
