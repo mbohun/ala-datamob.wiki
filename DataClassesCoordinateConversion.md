@@ -4,7 +4,7 @@
 This page sits within the broader context of [spatial data](DataClassesSpatial.md), and applies to converting or obfuscating (denaturing / blurring) coordinate locations.
 
 ### For a primer on some important fundamentals of coordinate location data, see: ###
-http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf
+02/0204%20ALAhandlingspatiallocationdata.pdf
 
 
 
