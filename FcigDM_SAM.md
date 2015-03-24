@@ -108,7 +108,7 @@ you delete or rename this file, dwc\_spc.sh will rebuild it from the database.
 Note: this is a costly operation (roughly 2 hours) and no subsequent exports will occur, to allow for any unwanted
 disciplines to be excluded by deletion or comment.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/sam-dwc_spc.sh.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spc.sh)<br>
+[![](FcigDM/sam-dwc_spc.sh.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spc.sh)<br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spc.sh'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spc.sh</a></i>
 
 <h3>dwc_spsub.sh</h3>
@@ -118,7 +118,7 @@ depending. Scripts ozdc_full.awk and ozdc_id.awk are called by dwc_spsub.sh, and
 an emu export and a darwincore csv. The output file DISCIPLINE-dwcid.csv is converted by ozdc_id.awk while<br>
 DISCIPLINE-dwcdata.csv is converted by ozdc_full.awk.<br>
 <br>
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spsub.sh'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/sam-dwc_spsub.sh.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spsub.sh'><img src='FcigDM/sam-dwc_spsub.sh.png' /></a><br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spsub.sh'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/dwc_spsub.sh</a></i>
 
 <h3>ozdc_full.awk, ozdc_id.awk</h3>
@@ -126,5 +126,5 @@ The fourth export component are the awk scripts, ozdc_full.awk and ozdc_id.awk. 
 scripts handle the mapping between an emu export and a darwincore csv – they are called on by dwc_spsub.sh<br>
 to convert data inline before output csv files are written by dwc_spc.sh.<br>
 <br>
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_full.awk'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/sam-ozdc_full.awk.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_full.awk'><img src='FcigDM/sam-ozdc_full.awk.png' /></a><br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_full.awk'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_full.awk</a> and <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_id.awk'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/sam/ozdc_id.awk</a></i>
