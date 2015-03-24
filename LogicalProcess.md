@@ -119,7 +119,7 @@ is there more effort required to achieve the desired outcomes? if yes, iterate
 
 # Other relevant considerations #
 
-![http://ala-datamob.googlecode.com/svn/wiki/01/0102%20DM%20generic%20implementation.jpg](http://ala-datamob.googlecode.com/svn/wiki/01/0102%20DM%20generic%20implementation.jpg)
+![Alt text](01/0102%20DM%20generic%20implementation.jpg)
 
 ![http://ala-datamob.googlecode.com/svn/wiki/01/0101/010101%20process-review-201105.png](http://ala-datamob.googlecode.com/svn/wiki/01/0101/010101%20process-review-201105.png)
 
