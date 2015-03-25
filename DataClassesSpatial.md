@@ -2,7 +2,7 @@
 2013/14 - _i rescued this from the old sites portal, which is behind a closed door - maybe one day i'll revise it to read a little easier_
 
 ## Fundamentals of geospatial coordinates and datums ##
-02/0204%20ALAhandlingspatiallocationdata.pdf
+[ALAhandlingspatiallocationdata.pdf](02/0204%20ALAhandlingspatiallocationdata.pdf)
 
 ## Regarding quality of coordinate locations ##
 [DataClassesCoordinateQuality](DataClassesCoordinateQuality)
