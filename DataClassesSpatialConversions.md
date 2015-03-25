@@ -10,10 +10,10 @@ see below for a simple truncating algorithm
 DataClassesSpatial?ts=1396308460&updated=DataClassesSpatial#Regarding_co-ordinates_in_degrees_%C2%B0_(arc)minutes_%27_(arc)se
 
 ### For a primer on the whole topic of geospatial data, see: ###
-02/0204%20ALAhandlingspatiallocationdata.pdf
+[ALAhandlingspatiallocationdata.pdf](02/0204%20ALAhandlingspatiallocationdata.pdf)
 
 ### For psuedo-code to convert + blur ###
-02/0206%20GeospatialConversionPseudoCode.pdf -
+[GeospatialConversionPseudoCode.pdf](02/0206%20GeospatialConversionPseudoCode.pdf) -
 **note:** _potentially flawed method of blurring referred to in this pdf ..._
   1. if a large number of sensitive records come from one point and are given a different (blurred) location each,
   1. then statistically, the distribution of blurred locations around the point is of a smaller than expected area -
