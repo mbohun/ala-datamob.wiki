@@ -157,7 +157,7 @@ After establishing a valid environment it reads from the input stream and expect
 
 Each row is mapped individually, as it is encountered in the source file, via the `map_record()` function defined in _anfc\_dwc.map.pl_. Mapping results - stored in a temporary variable `@arr_output` - are printed to the output stream (if possible) and any warnings or errors encountered during the mapping are stored in the `%hErrors` buffer. Under successful conditions the script also prints periodically to the log stream, with any error rows being specifically marked as well. At the end of input processing, the contents of the error buffer are flushed to the error stream in a structured format.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.run.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)<br>
+[![](FcigDM/anfc_dwc.run.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl)<br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.run.pl</a></i>
 
 <h3>anfc_dwc.map.pl</h3>
@@ -171,7 +171,7 @@ This function is called by <i>anfc_dwc.run.pl</i> to establish the output darwin
 <h4>map_record()</h4>
 This function is called by <i>anfc_dwc.run.pl</i> for each valid data row. All of the system-specific logic for converting ANFC source data to simple-dwc should live here, or in helper functions called by <code>map_record()</code>.<br>
 <br>
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='FcigDM/anfc_dwc.map.png' /></a><br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_record()</code> <i>function</i>
 
 Details on the steps in the previous diagram correspond with activity in <i>anfc_dwc.map.pl</i>:<br>
@@ -215,7 +215,7 @@ Called from <code>map_record()</code> to handle populating -<br>
 </li><li><code>dwc.coordinatePrecision</code>
 </li><li><b>note:</b> <code>dwc.verbatimLatitude</code> and <code>dwc.verbatimLongitude</code> are populated with source data by <code>map_record()</code> regardless of result</li></ul>
 
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anfc_dwc.map.coords.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'><img src='FcigDM/anfc_dwc.map.coords.png' /></a><br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anfc/anfc_dwc.map.pl</a></i> <code>map_coords()</code> <i>function</i>
 
 <h3>anfc_dwc.map-cntryocn.pl</h3>

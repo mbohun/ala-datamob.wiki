@@ -72,12 +72,12 @@ this method would also work in excel, but you would need to use the 'trunc' func
 
 these will wind up looking like a grid of dots on the map - here is an interesting example of this behaviour... _**note:** if you click on the picture to load this dataset in the spatial portal, you'll need to zoom in on an area of interest_
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/02/0207%20gridofpoints.jpg)](http://spatial.ala.org.au/?q=*%3A*&fq=%28state_conservation%3AEndangered%29&fq=sensitive%3A%22alreadyGeneralised%22#) All biocache records with: 'State conservation = endangered' AND 'Sensitive = alreadyGeneralised'
+[![](02/0207%20gridofpoints.jpg)](http://spatial.ala.org.au/?q=*%3A*&fq=%28state_conservation%3AEndangered%29&fq=sensitive%3A%22alreadyGeneralised%22#) All biocache records with: 'State conservation = endangered' AND 'Sensitive = alreadyGeneralised'
 
 
 ## Blurring ##
 
-For psuedo-code to convert + blur: http://ala-datamob.googlecode.com/svn/wiki/02/0206%20GeospatialConversionPseudoCode.pdf -
+For psuedo-code to convert + blur: 02/0206%20GeospatialConversionPseudoCode.pdf -
 **note:** _potentially flawed method of blurring referred to in this pdf link:_
   1. if a large number of sensitive records come from one point and are given a different (blurred) location each,
   1. then statistically, the distribution of blurred locations around the point is of a smaller than expected area -

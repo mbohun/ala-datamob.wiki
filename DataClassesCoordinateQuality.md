@@ -40,7 +40,7 @@ Chapman, A. D. 2005. Principles of Data Quality, version 1.0; pp 3–5 http://ww
 Bennett, S. 2011. Darwin Core Key Spatial Concepts
 https://docs.google.com/file/d/0B7rqu1P0r1N0MmU0ZjE2YzUtNTYwZS00ZTI4LTllMmUtNzFmMTYwZjdmYjc4/edit?pli=1&hl=en_US
 
-For a primer on coordinate locations, see: http://ala-datamob.googlecode.com/svn/wiki/02/0204%20ALAhandlingspatiallocationdata.pdf
+For a primer on coordinate locations, see: 02/0204%20ALAhandlingspatiallocationdata.pdf
 
 One discussion around how to handle uncertainty when it isn't provided as metadata, see: https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/UNCERTAINTY_NOT_SPECIFIED
 

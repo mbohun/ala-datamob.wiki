@@ -94,12 +94,12 @@ There are two parts to the exporter:
 ### anwc\_dwc.bat ###
 The first export component is a bash shell script, anwc\_dwc.bat, which is the entry point for running an export. This batch script encourages powershell.exe to connect to the sqlserver database and obtain the result of the query (see anwc\_dwc.sql) into darwincore-csv format; it then compresses the data using 7zip.exe and uploads the file to the upload.ala.org.au sftp server using psftp.exe.
 
-[![](http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.bat.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)<br>
+[![](FcigDM/anwc-anwc_dwc.bat.png)](https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat)<br>
 <i>Activity diagram for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.bat</a></i>
 
 <h3>anwc_dwc.sql</h3>
 The second export component is the sqlsvr query, anwc_dwc.sql, which is called by the batch file and powershell.exe. This must reside in the same directory as the batch file. It will extract data, joining source tables and introducing constants where necessary. Output is to anwc-dwcdata.csv in the same directory as the batch file.<br>
 <br>
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql.png' /></a><br>
-<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='http://ala-datamob.googlecode.com/svn/wiki/FcigDM/anwc-anwc_dwc.sql-ddconv.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='FcigDM/anwc-anwc_dwc.sql.png' /></a><br>
+<a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'><img src='FcigDM/anwc-anwc_dwc.sql-ddconv.png' /></a><br>
 <i>Activity diagrams for <a href='https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql'>https://github.com/AtlasOfLivingAustralia/ala-datamob/tree/master/biodomains/fcig-ozcam/anwc/anwc_dwc.sql</a></i>
