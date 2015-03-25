@@ -77,7 +77,7 @@ these will wind up looking like a grid of dots on the map - here is an interesti
 
 ## Blurring ##
 
-For psuedo-code to convert + blur: 02/0206%20GeospatialConversionPseudoCode.pdf -
+For psuedo-code to convert + blur: [GeospatialConversionPseudoCode.pdf](02/0206%20GeospatialConversionPseudoCode.pdf) -
 **note:** _potentially flawed method of blurring referred to in this pdf link:_
   1. if a large number of sensitive records come from one point and are given a different (blurred) location each,
   1. then statistically, the distribution of blurred locations around the point is of a smaller than expected area -
